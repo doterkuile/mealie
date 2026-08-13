@@ -1,11 +1,7 @@
 services:
   mealie:
     container_name: mealie
-    image: mealie:dev
-    build:
-      context: ../
-      target: production
-      dockerfile: ./docker/Dockerfile
+    image: ghcr.io/mealie-recipes/mealie:latest
     restart: always
     volumes:
       - mealie-data:/app/data/
